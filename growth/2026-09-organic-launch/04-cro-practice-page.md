@@ -39,7 +39,7 @@
 
   <aside class="fit-box">
     <p><strong>This guide is for you if:</strong> you have climbed consistently for ~2+ years, can crimp pain-free, and want a structured block rather than another protocol.</p>
-    <p><strong>It is not for you if:</strong> you are under 16, currently have finger pain, or have been climbing under a year. Start with the <a href="/curiousclimber/articles/8-week-finger-strength-block.html">free 8-week template</a> and the free readiness self-screen instead.</p>
+    <p><strong>It is not for you if:</strong> you are under 18, currently have finger pain, or have been climbing under a year. Start with the <a href="/curiousclimber/articles/8-week-finger-strength-block.html">free 8-week template</a> and the free readiness self-screen instead.</p>
   </aside>
 </section>
 ```

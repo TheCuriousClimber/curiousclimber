@@ -6,7 +6,7 @@ Applies to every article, community post, product page line, and email. A Sonnet
 - Numeric outcome promises: "add 20% to your max hang", "two grades in 8 weeks", "guaranteed".
 - Medical verbs applied to the product: cure, fix, heal, rehab (the guide is a training program, not a treatment).
 - Instructions to train through pain, "push through", or to load a finger that has popped, bowstrung, or swollen.
-- Hangboard prescriptions for readers who state they are under ~16 or have been climbing under ~1 year, without first saying the program is not designed for them.
+- Hangboard prescriptions for readers who state they are under 18 or have been climbing under ~1 year, without first saying the program is not designed for them.
 - Absolute physiology ("tendons take exactly X weeks"): use ranges and cite.
 - Comparisons that name and disparage other coaches or products.
 

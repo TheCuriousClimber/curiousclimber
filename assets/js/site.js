@@ -38,6 +38,19 @@
   };
   /* ------------------------------------------------------------------ */
 
+  /* ---- Visitor stats (Cloudflare Web Analytics: free, no cookies) ----
+     OFF until a site token is pasted below. To turn it on: create a free
+     Cloudflare account → Web Analytics → add thecuriousclimber.github.io →
+     copy only the token from the snippet it shows. The token is not a secret;
+     it is visible in every visitor's page source. */
+  var CF_ANALYTICS_TOKEN = "";
+  if (CF_ANALYTICS_TOKEN && location.hostname === "thecuriousclimber.github.io") {
+    var cf = document.createElement("script");
+    cf.type = "module";
+    cf.src = "https://static.cloudflareinsights.com/beacon.min.js?token=" + encodeURIComponent(CF_ANALYTICS_TOKEN);
+    document.head.appendChild(cf);
+  }
+
   function gumroadUrl(permalink) {
     return "https://" + GUMROAD_USER + ".gumroad.com/l/" + permalink + "?wanted=true";
   }
