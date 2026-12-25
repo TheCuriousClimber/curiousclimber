@@ -113,7 +113,7 @@ visitors hit the lead magnet immediately.
 
 1. **Hook:** "Should you be hangboarding at all?" / Run these 4 gates first. Free.
 2. **Gate 1 — Joint health:** any swelling, warmth, or tenderness around a finger joint? That's a flag.
-3. **Gate 2 — Climbing age:** under ~1 year consistent, or under 16? Build with climbing first.
+3. **Gate 2 — Climbing age:** under ~1 year consistent, or under 18? Build with climbing first.
 4. **Gate 3 — Tolerance:** can you hold a calm 10 s at bodyweight on a 20 mm edge, ≤3/10?
 5. **Gate 4 — Workload:** is this week a big spike over your recent normal? Spikes raise risk.
 6. Your most cautious answer routes you: **Red** → see a clinician. **Amber** → build capacity. **Green** → load carefully.
