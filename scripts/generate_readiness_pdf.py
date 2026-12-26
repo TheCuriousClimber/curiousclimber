@@ -159,7 +159,7 @@ def build_story(s):
             "This is an educational self-screen, not a diagnosis or a substitute for "
             "individual medical advice. It is designed for adult climbers considering "
             "structured hangboard loading. It is <b>not</b> designed for climbers under "
-            "about 16, for anyone with under roughly a year of consistent climbing, or "
+            "18, for anyone with under roughly a year of consistent climbing, or "
             "for a finger that is currently painful, swollen, or recently injured. "
             "<b>Any pop, swelling, bowstringing, or pain that persists beyond 48 hours "
             "means stop and see a physiotherapist or sports physician before loading.</b> "
@@ -205,7 +205,7 @@ def build_story(s):
                 s["cell"],
             ),
             Paragraph(
-                "Under ~1 year of consistent climbing, under age ~16, or a finger "
+                "Under ~1 year of consistent climbing, under age 18, or a finger "
                 "injury in the last 3 months.",
                 s["cell"],
             ),

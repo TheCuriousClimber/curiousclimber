@@ -20,7 +20,7 @@ hierarchy, prescription tables, and `page-break-after` markers between major sec
 - **Product name:** Contact Strength & Finger Power
 - **Type:** 8-week periodized finger-strength block (Practice program)
 - **Format shipped to customer:** PDF exported from `PROGRAM.md`
-- **Intended price:** **$39 CAD** (shown on `practice.html` as `$49` struck through → `$39`)
+- **Intended price:** **$39 CAD** (shown on `practice.html` as `$39`; no crossed-out price, because it has never sold at a higher one)
 
 ## How it maps to the store
 
